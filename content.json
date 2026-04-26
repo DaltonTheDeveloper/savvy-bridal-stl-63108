@@ -1,0 +1,32 @@
+{
+  "name": "Savvy Bridal STL",
+  "tagline": "Your dream wedding dress awaits in Saint Louis",
+  "about": "Welcome to Savvy Bridal STL, your friendly neighborhood bridal boutique right here in Saint Louis! We believe finding 'the one' should be a joyful and personal experience. Forget the stuffiness of big chains; we offer a warm, intimate setting where you can relax and explore beautiful gowns. Our passion is helping every bride-to-be find a dress that makes her feel absolutely radiant for her special day.",
+  "services": [
+    {
+      "name": "Bridal Gown Selection",
+      "description": "Explore a curated collection of stunning wedding dresses, from classic silhouettes to modern designs, to find your perfect match."
+    },
+    {
+      "name": "Bridesmaid Dress Fittings",
+      "description": "Discover a variety of stylish and flattering bridesmaid dresses that complement your bridal party and overall wedding aesthetic."
+    },
+    {
+      "name": "Accessory Styling",
+      "description": "Complete your bridal look with our selection of veils, jewelry, and other accessories, expertly chosen to enhance your gown."
+    }
+  ],
+  "phone": "+13143126396",
+  "address": "229 North Euclid Avenue, Saint Louis, MO, 63108",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63108",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#1b41c4",
+    "accent": "#d79549"
+  },
+  "recommended_domain": "savvybridalstl.us",
+  "template": "minimal"
+}
